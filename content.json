@@ -3,19 +3,19 @@
   "location": "Chuka University Science and Research Park, Tharaka-Nithi County, Kenya",
   "images": {
     "hero": {
-      "src": "/images/pamela.webp",
+      "src": "/images/pamela.WebP",
       "alt": "Founder Pamela Apuko smiling while holding BanaGirl Sanitary Pads packs"
     },
     "pads": {
-      "src": "/images/pads.webp",
+      "src": "/images/pads.WebP",
       "alt": "Stacked green BanaGirl Sanitary Pads packs"
     },
     "one": {
-      "src": "/images/card_one.webp",
+      "src": "/images/card_one.WebP",
       "alt": "Raw banana pseudo-stem, extracted fibre and finished BanaGirl pads on display at Chuka University"
     },
     "two": {
-      "src": "/images/card_two.webp",
+      "src": "/images/card_two.WebP",
       "alt": "BanaGirl leadership with institutional partners"
     }
   },
