@@ -1,0 +1,163 @@
+{
+  "brand": "BanaGirl Sanitary Pads",
+  "location": "Chuka University Science and Research Park, Tharaka-Nithi County, Kenya",
+  "images": {
+    "hero": {
+      "src": "/images/pamela.webp",
+      "alt": "Founder Pamela Apuko smiling while holding BanaGirl Sanitary Pads packs"
+    },
+    "pads": {
+      "src": "/images/pads.webp",
+      "alt": "Stacked green BanaGirl Sanitary Pads packs"
+    },
+    "one": {
+      "src": "/images/card_one.webp",
+      "alt": "Raw banana pseudo-stem, extracted fibre and finished BanaGirl pads on display at Chuka University"
+    },
+    "two": {
+      "src": "/images/card_two.webp",
+      "alt": "BanaGirl leadership with institutional partners"
+    }
+  },
+  "home": {
+    "title": "Dignified, biodegradable sanitary pads made in Kenya from banana fibre",
+    "lead": "BanaGirl turns banana pseudo-stem waste into plastic-free menstrual care for schools, NGOs, county governments and impact-led distributors.",
+    "cta1": "Partner or invest",
+    "cta2": "Request bulk quote or samples"
+  },
+  "recognition": [
+    {
+      "name": "Chuka University",
+      "note": "Science and Research Park incubation"
+    },
+    {
+      "name": "KeNIA",
+      "note": "Kenya National Innovation Agency"
+    },
+    {
+      "name": "Presidential Innovation Award",
+      "note": "2024/2025 first runner-up"
+    },
+    {
+      "name": "WFCP",
+      "note": "Global applied innovation honours"
+    }
+  ],
+  "problem": {
+    "title": "Period poverty and plastic waste, tackled in one local supply chain",
+    "pTitle": "Imported plastic pads and school absenteeism",
+    "pText": "Many conventional pads contain plastics that last for centuries in landfills and pit latrines, and they stay out of reach for many schoolgirls across East Africa.",
+    "pPoints": [
+      "Missed school days when affordable menstrual care is hard to get",
+      "Non-biodegradable layers that pollute soil and waterways"
+    ],
+    "sTitle": "Banana-fibre pads built for dignity and scale",
+    "sText": "BanaGirl upcycles post-harvest banana pseudo-stems from Kenyan farms into absorbent pads that break down after use. Every pack supports rural farmers and local manufacturing.",
+    "sPoints": [
+      "Biodegradable natural cellulose core",
+      "Made in Kenya and ready for county and NGO bulk supply"
+    ]
+  },
+  "product": {
+    "title": "Built for comfort, absorption and clean disposal",
+    "lead": "High-retention banana fibre with breathable layers, designed for everyday school and work wear.",
+    "benefits": [
+      {
+        "t": "Biodegradable",
+        "d": "Breaks down naturally after use."
+      },
+      {
+        "t": "Made in Kenya",
+        "d": "Locally sourced agricultural fibre that supports Kenyan livelihoods."
+      },
+      {
+        "t": "Breathable comfort",
+        "d": "Soft layers made for all-day wear."
+      },
+      {
+        "t": "Built for scale",
+        "d": "Standard pack formats for school and NGO distribution."
+      }
+    ],
+    "stepsTitle": "From farm waste to finished pad",
+    "steps": [
+      {
+        "t": "Banana pseudo-stem",
+        "d": "Post-harvest stems collected from smallholder farms"
+      },
+      {
+        "t": "Cellulose fibre",
+        "d": "Fibre extracted, purified and softened"
+      },
+      {
+        "t": "Finished pad",
+        "d": "Tested and packed for distribution"
+      }
+    ]
+  },
+  "science": {
+    "title": "Made at Chuka University Science and Research Park",
+    "lead": "BanaGirl turns a discarded crop residue, the banana pseudo-stem, into the absorbent core of a hygiene product.",
+    "captionOne": "Raw banana stem, extracted fibre and finished pads on display at Chuka University.",
+    "captionTwo": "BanaGirl leadership with institutional partners."
+  },
+  "impact": {
+    "title": "Built for social, educational and environmental returns",
+    "lead": "Each partnership supports five UN Sustainable Development Goals.",
+    "stats": [
+      {
+        "n": "100%",
+        "t": "Biodegradable",
+        "d": "Banana-fibre absorbent core"
+      },
+      {
+        "n": "5",
+        "t": "SDGs",
+        "d": "Health, education, gender equality, sanitation and responsible production"
+      },
+      {
+        "n": "2024/25",
+        "t": "Presidential Innovation Award",
+        "d": "First runner-up"
+      }
+    ],
+    "sdgs": [
+      {
+        "n": "SDG 3",
+        "t": "Good health and well-being",
+        "d": "Safe, breathable menstrual protection."
+      },
+      {
+        "n": "SDG 4",
+        "t": "Quality education",
+        "d": "Keeping girls in class through the school term."
+      },
+      {
+        "n": "SDG 5",
+        "t": "Gender equality",
+        "d": "Menstrual dignity without stigma or barriers."
+      },
+      {
+        "n": "SDG 6",
+        "t": "Clean water and sanitation",
+        "d": "Disposal that is gentler on soil and water."
+      },
+      {
+        "n": "SDG 12",
+        "t": "Responsible production",
+        "d": "Circular use of Kenyan banana harvest waste."
+      }
+    ]
+  },
+  "partner": {
+    "title": "Partner with BanaGirl for impact or bulk supply",
+    "lead": "Investor, NGO or county government? Tell us what you need and the team will prepare a brief or sample kit.",
+    "categories": [
+      "Impact investor",
+      "NGO or development partner",
+      "School or county bulk order",
+      "Research or academic partner"
+    ],
+    "success": "Thank you. We received your inquiry and will reply by email soon."
+  }
+}
